@@ -34,6 +34,25 @@ Abrir en navegador:
 
 - http://localhost:8000
 
+## Compartir públicamente (temporal)
+
+Desde la raíz del workspace:
+
+```bash
+cd /root/.openclaw/agents-workspaces/elroi-dev
+./scripts/share.sh prueba-landing 8000
+```
+
+Ejemplo real validado (túnel temporal):
+
+- https://www-alberta-holder-medal.trycloudflare.com
+
+Para detener túnel y servidor del proyecto:
+
+```bash
+./scripts/share-stop.sh prueba-landing
+```
+
 ## Repositorio
 
 - GitHub: https://github.com/OsmarLG/prueba-landing
