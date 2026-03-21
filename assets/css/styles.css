@@ -1,16 +1,16 @@
 :root {
-  --bg: #0a0f1e;
-  --bg-soft: #111827;
+  --bg: #0f172a;
+  --bg-soft: #1e293b;
   --surface: rgba(255, 255, 255, 0.05);
   --surface-hover: rgba(255, 255, 255, 0.08);
-  --text: #f8fafc;
+  --text: #f1f5f9;
   --muted: #94a3b8;
-  --primary: #3b82f6;
-  --primary-2: #8b5cf6;
-  --primary-3: #06b6d4;
+  --primary: #059669;
+  --primary-2: #10b981;
+  --primary-3: #34d399;
   --success: #10b981;
   --border: rgba(255, 255, 255, 0.1);
-  --border-hover: rgba(59, 130, 246, 0.4);
+  --border-hover: rgba(5, 150, 105, 0.4);
   --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
   --radius: 16px;
@@ -55,20 +55,20 @@ body {
 }
 
 .bg-blur-1 {
-  background: rgba(59, 130, 246, 0.3);
+  background: rgba(5, 150, 105, 0.2);
   top: -100px;
   left: -100px;
 }
 
 .bg-blur-2 {
-  background: rgba(139, 92, 246, 0.25);
+  background: rgba(16, 185, 129, 0.15);
   bottom: -150px;
   right: -100px;
   animation-delay: -6s;
 }
 
 .bg-blur-3 {
-  background: rgba(6, 182, 212, 0.2);
+  background: rgba(52, 211, 153, 0.1);
   top: 50%;
   left: 70%;
   width: 300px;
@@ -85,13 +85,16 @@ body {
 
 /* Header */
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   backdrop-filter: blur(12px);
-  background: rgba(10, 15, 30, 0.7);
+  background: rgba(10, 15, 30, 0.85);
   border-bottom: 1px solid var(--border);
-  z-index: 100;
+  z-index: 1000;
   padding: 0.5rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
 
 .nav {
@@ -124,6 +127,14 @@ body {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+.logo-sub {
+  font-size: 0.8rem;
+  color: var(--primary-3);
+  margin-left: 0.3rem;
+  font-weight: 500;
+  opacity: 0.9;
 }
 
 .nav-links {
@@ -220,7 +231,7 @@ body {
 
 /* Hero Section */
 .hero {
-  padding: 8rem 0 6rem;
+  padding: 9rem 0 6rem;
   text-align: center;
 }
 
@@ -233,7 +244,7 @@ body {
   margin-bottom: 1rem;
   display: inline-block;
   padding: 0.4rem 1rem;
-  background: rgba(6, 182, 212, 0.1);
+  background: rgba(52, 211, 153, 0.1);
   border-radius: 100px;
 }
 
@@ -302,7 +313,7 @@ h1 span {
 .hero-metrics article:hover {
   transform: translateY(-5px);
   border-color: var(--primary);
-  background: rgba(59, 130, 246, 0.05);
+  background: rgba(5, 150, 105, 0.05);
 }
 
 .metric-icon {
@@ -366,14 +377,14 @@ h1 span {
   transform: translateY(-8px);
   border-color: var(--primary);
   box-shadow: var(--shadow-lg);
-  background: rgba(59, 130, 246, 0.03);
+  background: rgba(5, 150, 105, 0.03);
 }
 
 .service-icon {
   font-size: 2.5rem;
   color: var(--primary);
   margin-bottom: 1.5rem;
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(5, 150, 105, 0.1);
   width: 60px;
   height: 60px;
   border-radius: 50%;
@@ -457,7 +468,7 @@ h1 span {
 }
 
 .demo-tab.active {
-  background: rgba(59, 130, 246, 0.2);
+  background: rgba(5, 150, 105, 0.2);
   color: var(--primary);
 }
 
@@ -510,7 +521,7 @@ h1 span {
 }
 
 .agent-card:hover {
-  background: rgba(59, 130, 246, 0.05);
+  background: rgba(5, 150, 105, 0.05);
   border-color: var(--primary);
 }
 
@@ -611,7 +622,7 @@ h1 span {
   font-size: 2rem;
   color: var(--primary);
   margin-bottom: 1.5rem;
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(5, 150, 105, 0.1);
   width: 60px;
   height: 60px;
   border-radius: 50%;
@@ -637,7 +648,7 @@ h1 span {
 }
 
 .metric-tag {
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(5, 150, 105, 0.1);
   color: var(--primary);
   padding: 0.3rem 0.8rem;
   border-radius: 100px;
@@ -647,7 +658,7 @@ h1 span {
 
 /* CTA Section */
 .cta-section {
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+  background: linear-gradient(135deg, rgba(5, 150, 105, 0.1), rgba(16, 185, 129, 0.1));
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
