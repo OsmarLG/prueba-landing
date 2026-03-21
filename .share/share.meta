@@ -1,0 +1,5 @@
+project=prueba-landing
+port=8000
+http_log=/root/.openclaw/agents-workspaces/elroi-dev/projects/prueba-landing/.share/http-20260319-202423.log
+cloudflared_log=/root/.openclaw/agents-workspaces/elroi-dev/projects/prueba-landing/.share/cloudflared-20260319-202423.log
+started_http=1

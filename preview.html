@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELROI Agency - Vista Previa</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 2rem;
+            background: #0a0f1e;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .preview-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+        .preview-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+        .preview-card h3 {
+            margin-top: 0;
+            color: #3b82f6;
+        }
+        .status {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 100px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .status-complete {
+            background: rgba(16, 185, 129, 0.2);
+            color: #10b981;
+        }
+        .status-live {
+            background: rgba(59, 130, 246, 0.2);
+            color: #3b82f6;
+        }
+        .features {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+        }
+        .cta {
+            text-align: center;
+            padding: 3rem;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+            border-radius: 16px;
+            margin-top: 3rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            margin: 0 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .screenshot {
+            width: 100%;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ELROI Agency - Landing Page Rediseñada</h1>
+            <p class="subtitle">Automatización inteligente multiagente para negocios escalables</p>
+            <div>
+                <span class="status status-complete">Diseño Completado</span>
+                <span class="status status-live">Listo para Producción</span>
+            </div>
+        </header>
+        
+        <div class="preview-grid">
+            <div class="preview-card">
+                <h3>🎯 Objetivo Cumplido</h3>
+                <p>Landing que muestra capacidades de automatización multiagente sin mencionar OpenClaw explícitamente.</p>
+                <ul class="features">
+                    <li>Branding ELROI Agency consistente</li>
+                    <li>Enfoque en soluciones de negocio</li>
+                    <li>Lenguaje orientado a resultados</li>
+                </ul>
+            </div>
+            
+            <div class="preview-card">
+                <h3>📱 Secciones Implementadas</h3>
+                <ul class="features">
+                    <li><strong>Hero</strong>: "Automatización inteligente multiagente para negocios escalables"</li>
+                    <li><strong>Servicios</strong>: 4 categorías de agentes especializados</li>
+                    <li><strong>Demo interactiva</strong>: Dashboard de agentes en tiempo real</li>
+                    <li><strong>Casos de uso</strong>: Zinzino, n8n, Notion</li>
+                    <li><strong>CTAs</strong>: Solicitar demo, comenzar onboarding, contactar</li>
+                </ul>
+            </div>
+            
+            <div class="preview-card">
+                <h3>🚀 Tecnología</h3>
+                <ul class="features">
+                    <li>HTML5 semántico y accesible</li>
+                    <li>CSS3 con variables, Grid, Flexbox</li>
+                    <li>JavaScript vanilla para interactividad</li>
+                    <li>Totalmente responsive</li>
+                    <li>Optimizado para performance</li>
+                </ul>
+            </div>
+            
+            <div class="preview-card">
+                <h3>🎨 Características de Diseño</h3>
+                <ul class="features">
+                    <li>Glassmorphism y gradientes animados</li>
+                    <li>Efectos de blur y transiciones suaves</li>
+                    <li>Animaciones reveal on scroll</li>
+                    <li>Interfaz de demo interactiva</li>
+                    <li>Métricas en tiempo real simuladas</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="preview-card">
+            <h3>📁 Estructura de Archivos</h3>
+            <pre style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; overflow: auto;">
+prueba-landing/
+├── index.html              # Página principal (15.7KB)
+├── assets/
+│   ├── css/
+│   │   └── styles.css     # Estilos (11.5KB)
+│   └── js/
+│       └── main.js        # Interactividad (9.2KB)
+├── README.md              # Documentación
+├── Dockerfile             # Configuración Docker
+├── nginx.conf            # Configuración Nginx
+└── preview.html          # Esta vista previa</pre>
+        </div>
+        
+        <div class="cta">
+            <h2>¿Listo para ver la landing en acción?</h2>
+            <p>La landing está completamente funcional y lista para ser desplegada en agency.elroi.cloud</p>
+            <div style="margin-top: 2rem;">
+                <a href="index.html" class="btn">Ver Landing Completa</a>
+                <a href="https://elroi.cloud" target="_blank" class="btn btn-secondary">Visitar elroi.cloud</a>
+            </div>
+        </div>
+        
+        <footer style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); color: #94a3b8;">
+            <p>ELROI Agency © 2024 - Automatización Multiagente Inteligente</p>
+            <p>Hosteado en elroi.cloud | Diseño y desarrollo por ELROI Dev</p>
+        </footer>
+    </div>
+</body>
+</html>

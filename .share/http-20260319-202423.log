@@ -1,0 +1,44 @@
+127.0.0.1 - - [19/Mar/2026 20:26:36] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('66.132.153.137', 59358)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/http/server.py", line 1311, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/usr/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+66.132.153.137 - - [19/Mar/2026 20:27:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2026 20:27:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2026 20:27:12] "GET /assets/css/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2026 20:27:13] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2026 20:27:13] code 404, message File not found
+127.0.0.1 - - [19/Mar/2026 20:27:13] "GET /favicon.ico HTTP/1.1" 404 -
+66.132.153.137 - - [19/Mar/2026 20:27:16] code 400, message Bad request version ('À\\x14À')
+66.132.153.137 - - [19/Mar/2026 20:27:16] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03ØÞeF±kXÿß¼\\_æÛÏ8\x9dE\x93ë ¼\x9að_§ÇaÏT¦Þ BÈÅÓ\x1f&/0j[j\x9f{\x85ÈØ©\x07ÆU\x97®\x17³\x12·\x1dt=\x94¼¥\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+66.132.153.137 - - [19/Mar/2026 20:27:17] "GET / HTTP/1.1" 200 -
+66.132.153.137 - - [19/Mar/2026 20:27:17] code 505, message Invalid HTTP version (2.0)
+66.132.153.137 - - [19/Mar/2026 20:27:17] "PRI * HTTP/2.0" 505 -
+66.132.153.137 - - [19/Mar/2026 20:27:17] code 404, message File not found
+66.132.153.137 - - [19/Mar/2026 20:27:17] "GET /favicon.ico HTTP/1.1" 404 -
+66.132.153.137 - - [19/Mar/2026 20:27:20] code 400, message Bad request version ('À\\x14À')
+66.132.153.137 - - [19/Mar/2026 20:27:20] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03l\x8f2ù\x9aïg\x82ê­Ð~WHî¡¹ºo&\x0fÚ3ÁuÝú¥R«{\x17 bA\x18vÚ\x0f¼±Ê\x86Æø\x12Ô\\ië"\x9c¿L­,»K Z`éê\x0d¹\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+66.132.153.137 - - [19/Mar/2026 20:27:21] code 404, message File not found
+66.132.153.137 - - [19/Mar/2026 20:27:21] "GET /robots.txt HTTP/1.1" 404 -
+127.0.0.1 - - [19/Mar/2026 20:57:06] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [19/Mar/2026 20:57:06] "GET /assets/css/styles.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Mar/2026 20:57:06] "GET /assets/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Mar/2026 20:57:07] code 404, message File not found
+127.0.0.1 - - [19/Mar/2026 20:57:07] "GET /favicon.ico HTTP/1.1" 404 -
